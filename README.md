@@ -51,7 +51,6 @@ transformam leitura de campo em decisão.
 
 ## Contato
 
-- E-mail: josyhenrique.cruz@gmail.com
 - LinkedIn: https://www.linkedin.com/in/josyhenriquecruz
 
 Fora da engenharia: mestre de Taekwondo 4º DAN, ex-atleta da seleção brasileira, pré-selecionado para os Jogos Olímpicos Rio 2016.
